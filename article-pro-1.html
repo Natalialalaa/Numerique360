@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About – Priscilla Natalia</title>
+  <link rel="stylesheet" href="reset.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml" href="/img/logo-iceberg-white.svg">
+</head>
+
+<body>
+
+<!-- ─── NAV ─── -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Home">
+      <img class="nav-logo-img" src="img/logo-iceberg-white.svg" alt="PN logo"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+    </a>
+    <button class="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="works.html">Works</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="#outro">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section id="hero" class="reveal">
+  <div class="hero-left">
+    <div class="counter">
+      <p>01<span>/</span></p>
+    </div>
+    <div class="hero-text">
+      <h1 class="hero-title">DM2I</h1>
+      <p class="article-subtitle">Data, Dataviz, Generative AI.</p>
+      <a href="https://drive.google.com/file/d/1i4K4sa3rqD47mxNU14zgy9BgGg7qWiVx/view?usp=sharing" class="article-live-link" target="_blank" rel="noopener noreferrer">Open PDF ↗</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="article-meta">
+      <div class="meta-item">
+        <span class="meta-label">Tools</span>
+        <p class="meta-value">Figma, VS Code, Notion, Excel, JSON</p>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Team</span>
+        <p class="meta-value">Priscilla Natalia • Laura Decoq • Fanta Kouyate • Marine Louise</p>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Duration</span>
+        <p class="meta-value">6 months</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── THE PROJECT ─── -->
+<section class="article-block reveal">
+  <h2>THE PROJECT</h2>
+  <div class="u-line"></div>
+  <div class="article-grid">
+    <div class="article-imgs-stack">
+      <div class="article-img-placeholder" style="position:relative; width:100%; min-height:500px;">
+        <iframe src="https://drive.google.com/file/d/1i4K4sa3rqD47mxNU14zgy9BgGg7qWiVx/preview" class="pdf-viewer" title="PDF Viewer" style="position:absolute; inset:0; width:100%; height:100%; border:0;"></iframe>
+      </div>
+    </div>
+
+    <div class="article-text">
+      <p>
+        DM2I is a collaborative research and web design project exploring the impact of generative artificial intelligence on the music industry. The objective was to document, structure and make accessible a complex set of issues including copyright, artist compensation, training data usage and the broader consequences of AI-generated music for creative professionals.
+      </p>
+
+      <p>
+        The project combined editorial research, data collection and digital mediation. Working as part of a four-person team, I contributed to the production of a public-facing website designed to translate these topics into a more readable and engaging experience through structured content and interactive visual formats.
+      </p>
+
+      <p>
+        The PDF displayed here corresponds to the original project deliverable produced during the internship period. As a continuation of this work, I later revisited the project independently and redesigned a more refined visual direction on Figma, based on a moodboard and references I selected myself to better align the interface, hierarchy and overall storytelling with the subject matter.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── DEVELOPMENT ─── -->
+<section class="article-block reveal">
+  <h2>DEVELOPMENT</h2>
+  <div class="u-line"></div>
+  <div class="article-grid">
+    <div class="article-text">
+      <p>
+        The first stage of the project focused on research, information gathering and content structuring. A shared methodology was established across the class to ensure consistency and reliability in the material being produced. To support this collaborative workflow, we used Notion to centralize sources and coordinate research, and Excel to organize, clean and analyse the collected information.
+      </p>
+
+      <p>
+        Once the content was validated, part of my role was to help prepare it for web integration by converting selected datasets into JSON files and structuring them for use in the final interface. I then worked on the implementation side of the project, contributing to the front-end integration of the website and to the creation of animated data visualizations aimed at making the information easier to understand for a non-specialist audience.
+      </p>
+
+      <p>
+        This project allowed me to work across the full production chain, from content preparation to visual restitution. It also gave me the opportunity to experiment with AI-assisted development workflows, while strengthening my skills in information architecture, front-end development and digital mediation through data-driven design.
+      </p>
+    </div>
+
+    <div class="article-img-placeholder">
+      <img src="img/article1-dev-1.png" alt="Development screenshot" style="width:100%; height:100%; object-fit:cover; display:block;" />
+    </div>
+  </div>
+</section>
+
+<!-- ─── OUTRO / CONTACT ─── -->
+<section id="outro" class="reveal">
+  <div class="outro-left">
+    <h2>Outro</h2>
+    <div class="u-line"></div>
+    <p>From idea to execution, each project is shaped with clarity, intention, and attention to detail — balancing creativity and technical precision. Open to all new professional opportunity and collaboration.</p>
+    <p class="location">📍 Bordeaux, France –<br>everywhere remotely.</p>
+  </div>
+
+  <div class="contact-right">
+    <h3 class="contact-heading">Let's build something meaningful</h3>
+    <form id="contactForm" novalidate>
+      <p>Discuss your project </p>
+      <div class="form-group">
+        <input type="text" name="name" placeholder="Name" autocomplete="name" required />
+      </div>
+      <div class="form-group">
+        <input type="email" name="email" placeholder="Email" autocomplete="email" required />
+      </div>
+      <div class="form-group">
+        <textarea name="message" placeholder="Message" rows="4" required></textarea>
+      </div>
+      <button type="submit" class="btn-orange">Send</button>
+    </form>
+    <div id="formMessage" class="form-message">
+      <p class="contact-note">// or reach out directly at</p>
+      <p class="contact-email">mail : priscillanatalia.id@gmail.com</p>
+      <p class="contact-calendy"><a href="https://calendly.com/priscillanatalia.id/30min" target="_blank" rel="noopener">google meet : book a meeting</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <span>Priscilla Natalia @ 2026</span>
+  <a href="https://linkedin.com/in/priscillanatalia.dev"
+     target="_blank" rel="noopener" class="footer-li" aria-label="LinkedIn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+      <rect x="2" y="9" width="4" height="12"/>
+      <circle cx="4" cy="4" r="2"/>
+    </svg>
+  </a>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
